@@ -1,0 +1,17 @@
+/* Mesmo tamanho do logotipo na página inicial e no Ensino. */
+.menu .navbar .navbar-brand .navbar-logo img.simoens-header-logo {
+  display: block;
+  width: 6rem;
+  min-width: 6rem;
+  height: 3.125rem !important;
+  max-height: none;
+  object-fit: contain;
+}
+
+@media (max-width: 767px) {
+  .menu .navbar .navbar-brand .navbar-logo img.simoens-header-logo {
+    width: 2.5rem;
+    min-width: 2.5rem !important;
+    height: 2.5rem !important;
+  }
+}
